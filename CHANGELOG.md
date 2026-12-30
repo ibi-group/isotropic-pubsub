@@ -1,5 +1,20 @@
 # isotropic-pubsub Changelog
 
+## 0.17.1 - 2026-12-29
+
+### Fixed
+
+**`until` works with long and calendar timeouts.** A `timeout` over 24.8 days elapsed immediately, and a `Temporal.Duration` with weeks, months, or years threw a `RangeError`. The fix comes from `isotropic-timeout-cancel` `~0.1.2`.
+
+### Changed
+
+- Fixed the license link in the README. It pointed to a file that doesn't exist.
+- Recommends `node ^26.15.1` / `npm ^11.21.3`.
+
+### Internal
+
+- The `lint` script includes `package.json`.
+
 ## 0.17.0 - 2026-08-23
 
 ### Breaking changes
